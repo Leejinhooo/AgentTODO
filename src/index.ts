@@ -1,4 +1,5 @@
 import { add, list, done, remove } from './commands.js';
+import { runTui } from './ui.js';
 
 const showUsage = (): void => {
   console.log(`사용법:
@@ -10,6 +11,12 @@ const showUsage = (): void => {
 
 const main = (): void => {
   const args = process.argv.slice(2);
+
+  if (args.length === 0) {
+    runTui();
+    return;
+  }
+
   const command = args[0];
 
   switch (command) {
