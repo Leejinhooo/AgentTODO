@@ -77,7 +77,7 @@ const addTodo = (screen: blessed.Widgets.Screen, list: blessed.Widgets.ListEleme
 };
 
 export const runTui = (): void => {
-  const screen = blessed.screen({ smartCSR: true, title: 'TODO' });
+  const screen = blessed.screen({ smartCSR: true, fullUnicode: true, title: 'TODO' });
 
   const title = blessed.text({
     top: 0,
